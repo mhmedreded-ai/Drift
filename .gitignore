@@ -1,0 +1,41 @@
+# Android / Gradle build outputs
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+.navigation/
+
+# Packaged binaries & bytecode
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Signing keys & local credentials (never commit)
+*.jks
+*.keystore
+keystore.properties
+google-services.json
+.env
+.env.*
+!.env.example
+
+# Logs & local runtime state
+*.log
+state.json
+hprof/
+*.hprof
+
+# OS / Editor files
+Thumbs.db
+*~
+*.swp
+.vscode/
